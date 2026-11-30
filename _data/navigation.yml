@@ -9,10 +9,10 @@
 
 main:
   - title: "Work Experience"
-    url: /cv/#work-experience
+    url: /work-experience/
 
   - title: "Education"
-    url: /cv/#education
+    url: /education/
 
   - title: "Portfolio"
     url: /portfolio/

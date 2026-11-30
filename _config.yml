@@ -23,7 +23,7 @@ repository               : "riceinator/riceinator.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "Professional Photo.jpg"
   name             : "Andy W. Yang"
   bio              : "Quantitative Rates Trader @ Deutsche Bank | MSE-DS Student @ University of Pennsylvania"
   location         : "New York City, New York"
@@ -36,7 +36,8 @@ author:
   arxiv            : # URL
   googlescholar    : # URL
   inspire-hep      : # URL
-  impactstory      : # https://brokercheck.finra.org/individual/summary/8184853
+  impactstory      : # URL
+  brokercheck      : "https://brokercheck.finra.org/individual/summary/8184853"
   orcid            : # URL
   semantic         : # URL
   ssrn             : # URL
@@ -70,7 +71,6 @@ author:
   pinterest        : # Username
   soundcloud       : # Username
   steam            : # Username
-  BrokerCheck      : https://brokercheck.finra.org/individual/summary/8184853
   tumblr           : # Username
   twitter          : # Username for X / Twitter
   vine             : # Username

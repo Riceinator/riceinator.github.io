@@ -10,6 +10,8 @@ author_profile: true
 ### Quantitative Rates Trader Associate
 **Deutsche Bank Securities Inc.** · Columbus Circle, NY · November 2025 – Present
 
+Systematic rates trader managing market making across U.S. Treasuries and listed rates futures, with focus on pricing, hedging/real-time risk management, execution optimization. Alpha research in microstructure and systematic relative value.
+
 ---
 
 ## Previous Work Experience

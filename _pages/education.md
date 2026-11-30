@@ -15,6 +15,6 @@ Expected August 2028
 
 ## Rutgers University – New Brunswick
 
-**B.S. in Mechanical Engineering** · Energy Concentration  
-**B.A. in Philosophy** · Dual Degree  
+**B.S. in Mechanical Engineering** · Energy Concentration · Magna Cum Laude
+**B.A. in Philosophy** · Dual Degree
 September 2018 – May 2022

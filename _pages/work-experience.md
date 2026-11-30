@@ -33,4 +33,27 @@ Processed more than 200 million additive manufacturing data points and developed
 ### [Founder and Securities Analyst](/work-experience/bullwark-founder-securities-analyst/)
 **Bullwark Holdings LLC** · New Brunswick, NJ · October 2019 – March 2022
 
-Managed model portfolios and a separately managed account program while developing a Python analytics pipeline for portfolio risk, regression analysis, Monte Carlo simulation, earnings forecasting, and mean-variance optimization.
+Managed separately managed account and developed a Python analytics pipeline for portfolio risk, regression analysis, Monte Carlo simulation, earnings forecasting, and mean-variance optimization.
+
+---
+
+## Internships
+
+### Deutsche Bank AG — Technology Summer Analyst
+**Deutsche Bank AG** · Wall Street, New York · June 2021 – August 2021
+
+Built an internal Python application that connected API endpoints, automated employee and client data collection and cleaning, and supported deployment across Python Flask, TeamCity, and OpenShift.
+
+---
+
+### Aersys Inc. — Mechatronics Summer Intern
+**Aersys Inc.** · Piscataway, NJ · June 2020 – August 2020
+
+Completed SolidWorks design work and 3-D printed prototypes for product flooring, maintenance components, insulation, and rover delivery systems; also standardized bill-of-materials naming conventions.
+
+---
+
+### TomoKnife, Ltd. — Field Engineering Intern
+**TomoKnife, Ltd.** · Beijing, China · May 2019 – June 2019
+
+Assisted field service engineers with mechanical and electrical issues involving the TomoTherapy System and translated technical documentation from Mandarin Chinese to English.

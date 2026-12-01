@@ -49,15 +49,35 @@
 }
 
 .archive {
-  &--cv > h2 {
-    color: #315a9e;
-    padding-bottom: 0.5em;
-    border-bottom: 1px solid #315a9e;
+  &--blue-headings {
+    > h1,
+    > h2 {
+      color: #315a9e;
+    }
+
+    > h1 + hr {
+      border-top-color: #315a9e;
+    }
+
+    > h2 {
+      padding-bottom: 0.5em;
+      border-bottom: 1px solid #315a9e;
+    }
   }
 
-  html[data-theme="dark"] &--cv > h2 {
-    color: #8bb6ff;
-    border-bottom-color: #8bb6ff;
+  html[data-theme="dark"] &--blue-headings {
+    > h1,
+    > h2 {
+      color: #8bb6ff;
+    }
+
+    > h1 + hr {
+      border-top-color: #8bb6ff;
+    }
+
+    > h2 {
+      border-bottom-color: #8bb6ff;
+    }
   }
 
   .experience-entry__header,

@@ -4,6 +4,7 @@ title: "Work Experience"
 permalink: /work-experience/
 author_profile: true
 hide_page_title: true
+blue_headings: true
 ---
 
 # Current Work Experience
@@ -58,7 +59,7 @@ hide_page_title: true
   <p>Managed separately managed account and developed a Python analytics pipeline for portfolio risk, regression analysis, Monte Carlo simulation, earnings forecasting, and mean-variance optimization.</p>
 </div>
 
-# Internships
+# Internship
 
 <hr>
 

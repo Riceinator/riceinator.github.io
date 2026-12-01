@@ -3,7 +3,7 @@ layout: archive
 title: "Education"
 permalink: /education/
 author_profile: true
-hide_page_title: true
+blue_headings: true
 ---
 
 <section class="education-entry">

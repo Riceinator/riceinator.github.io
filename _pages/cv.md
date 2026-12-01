@@ -53,18 +53,6 @@ New Brunswick, NJ · October 2019 – March 2022
 - Built Python and Jupyter-based analytics for equity betas, CAPM, multivariate regression, Monte Carlo risk simulations, and ARIMA earnings forecasts.
 - Developed a Markowitz mean-variance optimization workflow with pandas, NumPy, and PyPortfolioOpt.
 
-## Internships
-
-### [Technology Summer Analyst — Deutsche Bank AG](/work-experience/deutsche-bank-technology-summer-analyst/)
-Wall Street, New York · June 2021 – August 2021
-
-Built a Python Flask application connecting microservices and MySQL databases, automated deployments with Fabric, and documented the application and onboarded incoming analysts.
-
-### [Mechatronics Summer Intern — Aersys Inc.](/work-experience/aersys-mechatronics-summer-intern/)
-Piscataway, NJ · June 2020 – August 2020
-
-Designed mechanical components in SolidWorks, developed insulation prototypes that reduced time and production costs by 10%, and standardized bill-of-materials naming conventions.
-
 ## Skills & Licenses
 
 - **Programming and tools:** Python (pandas, NumPy, scikit-learn, PyTorch, matplotlib), Jupyter Notebook, Kdb+/Q, SQL, MATLAB, Linux.

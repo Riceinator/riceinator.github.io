@@ -77,6 +77,11 @@
     line-height: 1.2;
   }
 
+  .education-entry__divider {
+    grid-column: 1 / -1;
+    margin: 0.25em 0;
+  }
+
   .education-entry__details > div + div {
     margin-top: 0.15em;
   }

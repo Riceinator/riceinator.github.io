@@ -13,11 +13,10 @@ author_profile: true
 
 ## Trade Surveillance System
 
-- Built a machine learning trade surveillance system to augment the existing threshold-based alert process, analyzing features such as trade size and volume and saving approximately $100,000 in compliance analyst costs.
-- Developed and tuned a logistic regression pipeline to detect potentially fraudulent trades in foreign exchange and equities, achieving 96–97% accuracy.
-- Ranked potentially fraudulent trades into low-, medium-, and high-risk groups using model probability scores to improve compliance analysts' review efficiency.
-- Built Python and PySpark pipelines using logistic regression and gradient-boosted tree models across multiple asset classes.
-- Coordinated with product owners and management to move more than 40 models into production and mentored junior engineers.
+- Built a machine-learning surveillance system to augment threshold-based trade alerts using features such as trade size and volume, saving approximately $150,000 in compliance analyst and software costs.
+- Built Python and PySpark pipelines using Logistic Regression and XGBoost across six asset classes, achieving 90–95% accuracy and 80–85% F1.
+- Ranked potentially fraudulent trades into low-, medium-, and high-risk groups using model probability scores, reducing false-positive alerts by up to 10% per asset class.
+- Coordinated with product owners and management to deploy more than 40 models and mentored five junior engineers, contributing to an early promotion to associate.
 
 ## Client Analytics Platform
 

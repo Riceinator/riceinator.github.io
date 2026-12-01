@@ -3,6 +3,7 @@ layout: archive
 title: "Work Experience"
 permalink: /work-experience/
 author_profile: true
+hide_page_title: true
 ---
 
 # Current Work Experience

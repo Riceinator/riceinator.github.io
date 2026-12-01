@@ -3,11 +3,12 @@ layout: archive
 title: "Education"
 permalink: /education/
 author_profile: true
+hide_page_title: true
 ---
 
 <section class="education-entry">
   <div class="education-entry__header">
-    <h2 class="education-entry__institution">University of Pennsylvania</h2>
+    <h1 class="education-entry__institution">University of Pennsylvania</h1>
     <div class="education-entry__location">Philadelphia, PA</div>
     <div class="education-entry__details">
       <div><strong>Master of Applied Science in Computer Science</strong> · Artificial Intelligence Concentration</div>
@@ -19,7 +20,7 @@ author_profile: true
 
 <section class="education-entry">
   <div class="education-entry__header">
-    <h2 class="education-entry__institution">Rutgers University – New Brunswick</h2>
+    <h1 class="education-entry__institution">Rutgers University – New Brunswick</h1>
     <div class="education-entry__location">New Brunswick, NJ</div>
     <div class="education-entry__details">
       <div><strong>B.S. in Mechanical Engineering</strong> · Energy Concentration · Magna Cum Laude</div>

@@ -5,7 +5,7 @@ permalink: /work-experience/
 author_profile: true
 ---
 
-## Current Work Experience
+# Current Work Experience
 
 <div class="experience-entry">
   <div class="experience-entry__header">
@@ -18,7 +18,7 @@ author_profile: true
   <p>Systematic rates trader managing market making across U.S. Treasuries and listed rates futures, with focus on pricing, hedging/real-time risk management, execution optimization. Alpha research in microstructure and systematic relative value.</p>
 </div>
 
-## Previous Work Experience
+# Previous Work Experience
 
 <div class="experience-entry">
   <div class="experience-entry__header">
@@ -33,7 +33,7 @@ author_profile: true
 
 <div class="experience-entry">
   <div class="experience-entry__header">
-    <div class="experience-entry__organization">Rutgers University</div>
+    <div class="experience-entry__organization">Aresty Research Center, Rutgers University</div>
     <div class="experience-entry__location">Piscataway, NJ</div>
     <div class="experience-entry__role"><a href="/work-experience/aresty-research-assistant/">Research Assistant</a></div>
     <div class="experience-entry__dates">September 2021 – May 2022</div>
@@ -53,37 +53,26 @@ author_profile: true
   <p>Managed separately managed account and developed a Python analytics pipeline for portfolio risk, regression analysis, Monte Carlo simulation, earnings forecasting, and mean-variance optimization.</p>
 </div>
 
-## Internships
+# Internships
 
 <div class="experience-entry">
   <div class="experience-entry__header">
     <div class="experience-entry__organization">Deutsche Bank AG</div>
     <div class="experience-entry__location">Wall Street, New York</div>
-    <div class="experience-entry__role">Technology Summer Analyst</div>
+    <div class="experience-entry__role"><a href="/work-experience/deutsche-bank-technology-summer-analyst/">Technology Summer Analyst</a></div>
     <div class="experience-entry__dates">June 2021 – August 2021</div>
   </div>
 
-  <p>Built an internal Python application that connected API endpoints, automated employee and client data collection and cleaning, and supported deployment across Python Flask, TeamCity, and OpenShift.</p>
+  <p>Built a central Python Flask application connecting microservices and MySQL databases to process internal employee and client data, including unstructured data, and improve operational efficiency.</p>
 </div>
 
 <div class="experience-entry">
   <div class="experience-entry__header">
     <div class="experience-entry__organization">Aersys Inc.</div>
     <div class="experience-entry__location">Piscataway, NJ</div>
-    <div class="experience-entry__role">Mechatronics Summer Intern</div>
+    <div class="experience-entry__role"><a href="/work-experience/aersys-mechatronics-summer-intern/">Mechatronics Summer Intern</a></div>
     <div class="experience-entry__dates">June 2020 – August 2020</div>
   </div>
 
-  <p>Completed SolidWorks design work and 3-D printed prototypes for product flooring, maintenance components, insulation, and rover delivery systems; also standardized bill-of-materials naming conventions.</p>
-</div>
-
-<div class="experience-entry">
-  <div class="experience-entry__header">
-    <div class="experience-entry__organization">TomoKnife, Ltd.</div>
-    <div class="experience-entry__location">Beijing, China</div>
-    <div class="experience-entry__role">Field Engineering Intern</div>
-    <div class="experience-entry__dates">May 2019 – June 2019</div>
-  </div>
-
-  <p>Assisted field service engineers with mechanical and electrical issues involving the TomoTherapy System and translated technical documentation from Mandarin Chinese to English.</p>
+  <p>Used SolidWorks to design product flooring, maintenance door hinges, heating and cooling modules, and a rover delivery bay; developed 3-D-printed insulation prototypes that reduced time and production costs by 10%.</p>
 </div>

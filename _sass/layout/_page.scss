@@ -49,7 +49,8 @@
 }
 
 .archive {
-  .experience-entry__header {
+  .experience-entry__header,
+  .education-entry__header {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
     column-gap: 1em;
@@ -58,13 +59,26 @@
     margin: 1.75em 0 0.5em;
   }
 
-  .experience-entry__organization {
+  .experience-entry__organization,
+  .education-entry__institution {
     font-weight: bold;
   }
 
   .experience-entry__location,
-  .experience-entry__dates {
+  .experience-entry__dates,
+  .education-entry__location,
+  .education-entry__dates {
     text-align: right;
+  }
+
+  .education-entry__institution {
+    margin: 0;
+    font-size: 1.2em;
+    line-height: 1.2;
+  }
+
+  .education-entry__details > div + div {
+    margin-top: 0.15em;
   }
 
   .experience-entry__role {
@@ -76,14 +90,17 @@
   }
 
   @include breakpoint(max-width $small) {
-    .experience-entry__header {
+    .experience-entry__header,
+    .education-entry__header {
       grid-template-columns: minmax(0, 1fr);
       row-gap: 0.25em;
       margin-top: 1.5em;
     }
 
     .experience-entry__location,
-    .experience-entry__dates {
+    .experience-entry__dates,
+    .education-entry__location,
+    .education-entry__dates {
       text-align: left;
     }
   }

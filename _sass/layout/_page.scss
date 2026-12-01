@@ -48,8 +48,7 @@
   font-size: $type-size-4;
 }
 
-.page__content {
-
+.archive {
   .experience-entry__header {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
@@ -88,6 +87,9 @@
       text-align: left;
     }
   }
+}
+
+.page__content {
 
   h2 {
     padding-bottom: 0.5em;

@@ -14,11 +14,11 @@ hide_page_title: true
     <div class="education-entry__details education-entry__details--dated">
       <div>
         <span><strong>Master of Science in Engineering in Data Science</strong> · Dual Degree</span>
-        <span class="education-entry__dates">Expected August 2028</span>
+        <span class="education-entry__dates">Expected Graduation: August 2028</span>
       </div>
       <div>
         <span><strong>Master of Applied Science in Computer Science</strong> · Artificial Intelligence Concentration</span>
-        <span class="education-entry__dates">Expected December 2026</span>
+        <span class="education-entry__dates">December 2026</span>
       </div>
     </div>
   </div>

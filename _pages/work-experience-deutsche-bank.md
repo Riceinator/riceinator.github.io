@@ -3,8 +3,9 @@ layout: single
 title: "Machine Learning Engineer Associate"
 permalink: /work-experience/deutsche-bank-machine-learning-engineer/
 author_profile: true
-hide_page_title: true
 ---
+
+**Deutsche Bank AG** · Columbus Circle, NY · July 2022 – November 2025
 
 ## Trade Surveillance System
 

@@ -7,6 +7,8 @@ author_profile: true
 
 # Current Work Experience
 
+<hr>
+
 <div class="experience-entry">
   <div class="experience-entry__header">
     <div class="experience-entry__organization">Deutsche Bank Securities Inc.</div>
@@ -19,6 +21,8 @@ author_profile: true
 </div>
 
 # Previous Work Experience
+
+<hr>
 
 <div class="experience-entry">
   <div class="experience-entry__header">
@@ -54,6 +58,8 @@ author_profile: true
 </div>
 
 # Internships
+
+<hr>
 
 <div class="experience-entry">
   <div class="experience-entry__header">

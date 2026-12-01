@@ -50,6 +50,45 @@
 
 .page__content {
 
+  .experience-entry__header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 1em;
+    row-gap: 0.15em;
+    align-items: baseline;
+    margin: 1.75em 0 0.5em;
+  }
+
+  .experience-entry__organization {
+    font-weight: bold;
+  }
+
+  .experience-entry__location,
+  .experience-entry__dates {
+    text-align: right;
+  }
+
+  .experience-entry__role {
+    font-style: italic;
+  }
+
+  .experience-entry p {
+    margin-bottom: 1.75em;
+  }
+
+  @include breakpoint(max-width $small) {
+    .experience-entry__header {
+      grid-template-columns: minmax(0, 1fr);
+      row-gap: 0.25em;
+      margin-top: 1.5em;
+    }
+
+    .experience-entry__location,
+    .experience-entry__dates {
+      text-align: left;
+    }
+  }
+
   h2 {
     padding-bottom: 0.5em;
     border-bottom: 1px solid var(--global-border-color);

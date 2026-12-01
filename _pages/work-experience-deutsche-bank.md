@@ -24,9 +24,12 @@ author_profile: true
 - Applied BERTopic and Latent Dirichlet Allocation (LDA) to extract themes and subtopics from email text, and built interactive Streamlit dashboards to visualize the results.
 - Fine-tuned a logistic regression model using Low-Rank Adaptation (LoRA), reducing fine-tuning time by over 90%.
 
-## Software Engineer
+## Compliance Chatbot
 
-*July 2022 – February 2023*
+- Designed and implemented a LangChain generative-AI chatbot using Retrieval-Augmented Generation (RAG) to provide accurate, context-aware responses across more than 50 compliance-related documents, including personal trading guidelines.
+- Used vector databases, cosine similarity, and embedding-based search to improve document retrieval precision, with source attribution linking users to original documents.
+
+## Instrument and Reference Data Services
 
 - Refactored legacy Standard Instrument Protocol (SIP) data flows into a centralized reference database, streamlining regulatory workflows and improving operational efficiency.
 - Built an internal Know-Your-Data (KYD) Python tool that checks data quality, including missing or conflicting data points, by comparing JSON objects.

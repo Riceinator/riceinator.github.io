@@ -11,11 +11,16 @@ hide_page_title: true
     <h1 class="education-entry__institution">University of Pennsylvania</h1>
     <div class="education-entry__location">Philadelphia, PA</div>
     <hr class="education-entry__divider">
-    <div class="education-entry__details">
-      <div><strong>Master of Science in Engineering in Data Science</strong> · Dual Degree</div>
-      <div><strong>Master of Applied Science in Computer Science</strong> · Artificial Intelligence Concentration</div>
+    <div class="education-entry__details education-entry__details--dated">
+      <div>
+        <span><strong>Master of Science in Engineering in Data Science</strong> · Dual Degree</span>
+        <span class="education-entry__dates">Expected August 2028</span>
+      </div>
+      <div>
+        <span><strong>Master of Applied Science in Computer Science</strong> · Artificial Intelligence Concentration</span>
+        <span class="education-entry__dates">Expected December 2026</span>
+      </div>
     </div>
-    <div class="education-entry__dates">Expected August 2028</div>
   </div>
 </section>
 

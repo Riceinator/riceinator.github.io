@@ -128,6 +128,18 @@
     }
   }
 
+  .education-entry__details-with-logo {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: 44px minmax(0, 1fr);
+    column-gap: 0.75em;
+    align-items: center;
+
+    > .education-entry__details--dated {
+      grid-column: auto;
+    }
+  }
+
   .experience-entry__role {
     font-style: italic;
   }
@@ -229,6 +241,11 @@
 
     .education-entry__details--dated > div {
       grid-template-columns: minmax(0, 1fr);
+    }
+
+    .education-entry__details-with-logo {
+      grid-template-columns: 36px minmax(0, 1fr);
+      column-gap: 0.65em;
     }
 
     .experience-entry--with-logo {

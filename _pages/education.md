@@ -6,22 +6,22 @@ author_profile: true
 blue_headings: true
 ---
 
-<section class="education-entry education-entry--with-logo">
-  <div class="education-entry__logos">
-    <img class="education-entry__logo" src="{{ site.baseurl }}/images/University%20of%20Pennsylvania%20Logo.jpg" alt="University of Pennsylvania logo">
-  </div>
+<section class="education-entry">
   <div class="education-entry__header">
     <h1 class="education-entry__institution">University of Pennsylvania</h1>
     <div class="education-entry__location">Philadelphia, PA</div>
     <hr class="education-entry__divider">
-    <div class="education-entry__details education-entry__details--dated">
-      <div>
-        <span><strong>Master of Science in Engineering in Data Science</strong> · Dual Degree</span>
-        <span class="education-entry__dates">Expected Graduation: August 2028</span>
-      </div>
-      <div>
-        <span><strong>Master of Applied Science in Computer Science</strong> · Artificial Intelligence Concentration</span>
-        <span class="education-entry__dates">December 2026</span>
+    <div class="education-entry__details-with-logo">
+      <img class="education-entry__degree-logo" src="{{ site.baseurl }}/images/University%20of%20Pennsylvania%20Logo.jpg" alt="University of Pennsylvania logo">
+      <div class="education-entry__details education-entry__details--dated">
+        <div>
+          <span><strong>Master of Science in Engineering in Data Science</strong> · Dual Degree</span>
+          <span class="education-entry__dates">Expected Graduation: August 2028</span>
+        </div>
+        <div>
+          <span><strong>Master of Applied Science in Computer Science</strong> · Artificial Intelligence Concentration</span>
+          <span class="education-entry__dates">December 2026</span>
+        </div>
       </div>
     </div>
   </div>

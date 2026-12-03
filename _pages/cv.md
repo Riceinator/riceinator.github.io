@@ -18,7 +18,7 @@ Quantitative finance and machine learning professional with experience in fixed-
 
 ### Quantitative Rates Trader Associate
 <div class="cv-experience-entry">
-  <img class="cv-experience-entry__logo" src="{{ site.baseurl }}/images/Deutsche%20Bank%20Logo.jpg" alt="Deutsche Bank logo">
+  <img class="cv-experience-entry__logo" src="{{ site.baseurl }}/images/Deutsche%20Bank%20Logo.png" alt="Deutsche Bank logo">
   <div class="cv-experience-entry__body">
     <p><strong>Deutsche Bank Securities Inc.</strong> · Columbus Circle, NY · November 2025 – Present</p>
     <p>Manage market-making and day-to-day risk for U.S. Treasury products, including pricing, hedging, and inventory management.</p>
@@ -27,7 +27,7 @@ Quantitative finance and machine learning professional with experience in fixed-
 
 ### [Machine Learning Engineer Associate](/work-experience/deutsche-bank-machine-learning-engineer/)
 <div class="cv-experience-entry">
-  <img class="cv-experience-entry__logo" src="{{ site.baseurl }}/images/Deutsche%20Bank%20Logo.jpg" alt="Deutsche Bank logo">
+  <img class="cv-experience-entry__logo" src="{{ site.baseurl }}/images/Deutsche%20Bank%20Logo.png" alt="Deutsche Bank logo">
   <div class="cv-experience-entry__body">
     <p><strong>Deutsche Bank AG</strong> · Columbus Circle, NY · July 2022 – November 2025</p>
     <ul>

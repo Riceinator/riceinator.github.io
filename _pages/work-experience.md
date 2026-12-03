@@ -12,7 +12,7 @@ blue_headings: true
 <hr>
 
 <div class="experience-entry experience-entry--with-logo">
-  <img class="experience-entry__logo" src="{{ site.baseurl }}/images/Deutsche%20Bank%20Logo.jpg" alt="Deutsche Bank logo">
+  <img class="experience-entry__logo" src="{{ site.baseurl }}/images/Deutsche%20Bank%20Logo.png" alt="Deutsche Bank logo">
   <div class="experience-entry__content">
     <div class="experience-entry__header">
       <div class="experience-entry__organization">Deutsche Bank Securities Inc.</div>
@@ -30,7 +30,7 @@ blue_headings: true
 <hr>
 
 <div class="experience-entry experience-entry--with-logo">
-  <img class="experience-entry__logo" src="{{ site.baseurl }}/images/Deutsche%20Bank%20Logo.jpg" alt="Deutsche Bank logo">
+  <img class="experience-entry__logo" src="{{ site.baseurl }}/images/Deutsche%20Bank%20Logo.png" alt="Deutsche Bank logo">
   <div class="experience-entry__content">
     <div class="experience-entry__header">
       <div class="experience-entry__organization">Deutsche Bank AG</div>

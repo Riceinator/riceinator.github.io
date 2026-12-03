@@ -267,11 +267,6 @@
   }
 }
 
-html:not([data-theme="dark"]) .archive .experience-entry__logo--dark-on-light {
-  filter: brightness(0);
-}
-
-html[data-theme="dark"] .archive .experience-entry__logo--brighten-dark,
 html[data-theme="dark"] .archive .education-entry__logo--brighten-dark {
   filter: brightness(1.6);
 }

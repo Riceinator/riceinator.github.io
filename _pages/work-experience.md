@@ -44,7 +44,7 @@ blue_headings: true
 </div>
 
 <div class="experience-entry experience-entry--with-logo">
-  <img class="experience-entry__logo experience-entry__logo--brighten-dark" src="{{ site.baseurl }}/images/Aresty%20Research%20Center%20Logo.png" alt="Aresty Research Center logo">
+  <img class="experience-entry__logo" src="{{ site.baseurl }}/images/Aresty%20Research%20Center%20Logo.jpg" alt="Aresty Research Center logo">
   <div class="experience-entry__content">
     <div class="experience-entry__header">
       <div class="experience-entry__organization">Aresty Research Center, Rutgers University</div>
@@ -58,7 +58,7 @@ blue_headings: true
 </div>
 
 <div class="experience-entry experience-entry--with-logo">
-  <img class="experience-entry__logo experience-entry__logo--brighten-dark" src="{{ site.baseurl }}/images/Bullwark%20Holdings%20LLC%20Logo.png" alt="Bullwark Holdings logo">
+  <img class="experience-entry__logo" src="{{ site.baseurl }}/images/Bullwark%20Holdings%20LLC%20Logo.jpg" alt="Bullwark Holdings logo">
   <div class="experience-entry__content">
     <div class="experience-entry__header">
       <div class="experience-entry__organization">Bullwark Holdings LLC</div>
@@ -90,7 +90,7 @@ blue_headings: true
 </div>
 
 <div class="experience-entry experience-entry--with-logo">
-  <img class="experience-entry__logo experience-entry__logo--dark-on-light" src="{{ site.baseurl }}/images/Aersys%20Inc.%20Logo.png" alt="Aersys logo">
+  <img class="experience-entry__logo" src="{{ site.baseurl }}/images/Aersys%20Inc.%20Logo.jpg" alt="Aersys logo">
   <div class="experience-entry__content">
     <div class="experience-entry__header">
       <div class="experience-entry__organization">Aersys Inc.</div>

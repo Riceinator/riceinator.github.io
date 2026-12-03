@@ -6,7 +6,10 @@ author_profile: true
 blue_headings: true
 ---
 
-<section class="education-entry">
+<section class="education-entry education-entry--with-logo">
+  <div class="education-entry__logos">
+    <img class="education-entry__logo education-entry__logo--brighten-dark" src="{{ site.baseurl }}/images/University%20of%20Pennsylvania%20Logo.png" alt="University of Pennsylvania logo">
+  </div>
   <div class="education-entry__header">
     <h1 class="education-entry__institution">University of Pennsylvania</h1>
     <div class="education-entry__location">Philadelphia, PA</div>
@@ -24,7 +27,11 @@ blue_headings: true
   </div>
 </section>
 
-<section class="education-entry">
+<section class="education-entry education-entry--with-logo education-entry--with-double-logo">
+  <div class="education-entry__logos">
+    <img class="education-entry__logo education-entry__logo--small education-entry__logo--brighten-dark" src="{{ site.baseurl }}/images/Rutgers%20University%20-%20New%20Brunswick%20Logo.png" alt="Rutgers University–New Brunswick logo">
+    <img class="education-entry__logo education-entry__logo--small" src="{{ site.baseurl }}/images/Rutgers%20University%20-%20School%20of%20Engineering%20Logo.jpg" alt="Rutgers School of Engineering logo">
+  </div>
   <div class="education-entry__header">
     <h1 class="education-entry__institution">Rutgers University – New Brunswick</h1>
     <div class="education-entry__location">New Brunswick, NJ</div>

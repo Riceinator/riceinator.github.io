@@ -43,26 +43,32 @@ blue_headings: true
   </div>
 </div>
 
-<div class="experience-entry">
-  <div class="experience-entry__header">
-    <div class="experience-entry__organization">Aresty Research Center, Rutgers University</div>
-    <div class="experience-entry__location">Piscataway, NJ</div>
-    <div class="experience-entry__role"><a href="/work-experience/aresty-research-assistant/">Research Assistant</a></div>
-    <div class="experience-entry__dates">September 2021 – May 2022</div>
-  </div>
+<div class="experience-entry experience-entry--with-logo">
+  <img class="experience-entry__logo experience-entry__logo--brighten-dark" src="{{ site.baseurl }}/images/Aresty%20Research%20Center%20Logo.png" alt="Aresty Research Center logo">
+  <div class="experience-entry__content">
+    <div class="experience-entry__header">
+      <div class="experience-entry__organization">Aresty Research Center, Rutgers University</div>
+      <div class="experience-entry__location">Piscataway, NJ</div>
+      <div class="experience-entry__role"><a href="/work-experience/aresty-research-assistant/">Research Assistant</a></div>
+      <div class="experience-entry__dates">September 2021 – May 2022</div>
+    </div>
 
-  <p>Processed more than 200 million additive manufacturing data points and developed K-Nearest Neighbors, Support Vector Machine, and neural network models to evaluate 3-D printed parts.</p>
+    <p>Processed more than 200 million additive manufacturing data points and developed K-Nearest Neighbors, Support Vector Machine, and neural network models to evaluate 3-D printed parts.</p>
+  </div>
 </div>
 
-<div class="experience-entry">
-  <div class="experience-entry__header">
-    <div class="experience-entry__organization">Bullwark Holdings LLC</div>
-    <div class="experience-entry__location">New Brunswick, NJ</div>
-    <div class="experience-entry__role"><a href="/work-experience/bullwark-founder-securities-analyst/">Founder and Securities Analyst</a></div>
-    <div class="experience-entry__dates">October 2019 – March 2022</div>
-  </div>
+<div class="experience-entry experience-entry--with-logo">
+  <img class="experience-entry__logo experience-entry__logo--brighten-dark" src="{{ site.baseurl }}/images/Bullwark%20Holdings%20LLC%20Logo.png" alt="Bullwark Holdings logo">
+  <div class="experience-entry__content">
+    <div class="experience-entry__header">
+      <div class="experience-entry__organization">Bullwark Holdings LLC</div>
+      <div class="experience-entry__location">New Brunswick, NJ</div>
+      <div class="experience-entry__role"><a href="/work-experience/bullwark-founder-securities-analyst/">Founder and Securities Analyst</a></div>
+      <div class="experience-entry__dates">October 2019 – March 2022</div>
+    </div>
 
-  <p>Managed separately managed account and developed a Python analytics pipeline for portfolio risk, regression analysis, Monte Carlo simulation, earnings forecasting, and mean-variance optimization.</p>
+    <p>Managed separately managed account and developed a Python analytics pipeline for portfolio risk, regression analysis, Monte Carlo simulation, earnings forecasting, and mean-variance optimization.</p>
+  </div>
 </div>
 
 # Internship
@@ -83,13 +89,16 @@ blue_headings: true
   </div>
 </div>
 
-<div class="experience-entry">
-  <div class="experience-entry__header">
-    <div class="experience-entry__organization">Aersys Inc.</div>
-    <div class="experience-entry__location">Piscataway, NJ</div>
-    <div class="experience-entry__role"><a href="/work-experience/aersys-mechatronics-summer-intern/">Mechatronics Summer Intern</a></div>
-    <div class="experience-entry__dates">June 2020 – August 2020</div>
-  </div>
+<div class="experience-entry experience-entry--with-logo">
+  <img class="experience-entry__logo experience-entry__logo--dark-on-light" src="{{ site.baseurl }}/images/Aersys%20Inc.%20Logo.png" alt="Aersys logo">
+  <div class="experience-entry__content">
+    <div class="experience-entry__header">
+      <div class="experience-entry__organization">Aersys Inc.</div>
+      <div class="experience-entry__location">Piscataway, NJ</div>
+      <div class="experience-entry__role"><a href="/work-experience/aersys-mechatronics-summer-intern/">Mechatronics Summer Intern</a></div>
+      <div class="experience-entry__dates">June 2020 – August 2020</div>
+    </div>
 
-  <p>Used SolidWorks to design product flooring, maintenance door hinges, heating and cooling modules, and a rover delivery bay; developed 3-D-printed insulation prototypes that reduced time and production costs by 10%.</p>
+    <p>Used SolidWorks to design product flooring, maintenance door hinges, heating and cooling modules, and a rover delivery bay; developed 3-D-printed insulation prototypes that reduced time and production costs by 10%.</p>
+  </div>
 </div>

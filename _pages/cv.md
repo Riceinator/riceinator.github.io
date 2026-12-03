@@ -19,23 +19,23 @@ Quantitative finance and machine learning professional with experience in fixed-
 ### Quantitative Rates Trader Associate
 <div class="cv-experience-entry">
   <img class="cv-experience-entry__logo" src="{{ site.baseurl }}/images/Deutsche%20Bank%20Logo.jpg" alt="Deutsche Bank logo">
-  <div class="cv-experience-entry__body" markdown="1">
-    <strong>Deutsche Bank Securities Inc.</strong> · Columbus Circle, NY · November 2025 – Present
-
-    Manage market-making and day-to-day risk for U.S. Treasury products, including pricing, hedging, and inventory management.
+  <div class="cv-experience-entry__body">
+    <p><strong>Deutsche Bank Securities Inc.</strong> · Columbus Circle, NY · November 2025 – Present</p>
+    <p>Manage market-making and day-to-day risk for U.S. Treasury products, including pricing, hedging, and inventory management.</p>
   </div>
 </div>
 
 ### [Machine Learning Engineer Associate](/work-experience/deutsche-bank-machine-learning-engineer/)
 <div class="cv-experience-entry">
   <img class="cv-experience-entry__logo" src="{{ site.baseurl }}/images/Deutsche%20Bank%20Logo.jpg" alt="Deutsche Bank logo">
-  <div class="cv-experience-entry__body" markdown="1">
-    <strong>Deutsche Bank AG</strong> · Columbus Circle, NY · July 2022 – November 2025
-
-    - Built Python and PySpark trade-surveillance pipelines using Logistic Regression and XGBoost across six asset classes; achieved 90–95% accuracy and 80–85% F1, with risk-based alert triage.
-    - Helped reduce false-positive alerts by up to 10% per asset class and compliance analyst and software costs by approximately $150,000.
-    - Coordinated the production deployment of 40+ models and mentored five junior engineers.
-    - Processed 100,000+ internal trader emails with PySpark and Hadoop; applied BERTopic and LDA and built Streamlit dashboards. Used LoRA fine-tuning to reduce training time by over 90%.
+  <div class="cv-experience-entry__body">
+    <p><strong>Deutsche Bank AG</strong> · Columbus Circle, NY · July 2022 – November 2025</p>
+    <ul>
+      <li>Built Python and PySpark trade-surveillance pipelines using Logistic Regression and XGBoost across six asset classes; achieved 90–95% accuracy and 80–85% F1, with risk-based alert triage.</li>
+      <li>Helped reduce false-positive alerts by up to 10% per asset class and compliance analyst and software costs by approximately $150,000.</li>
+      <li>Coordinated the production deployment of 40+ models and mentored five junior engineers.</li>
+      <li>Processed 100,000+ internal trader emails with PySpark and Hadoop; applied BERTopic and LDA and built Streamlit dashboards. Used LoRA fine-tuning to reduce training time by over 90%.</li>
+    </ul>
   </div>
 </div>
 

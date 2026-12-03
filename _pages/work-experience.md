@@ -11,30 +11,36 @@ blue_headings: true
 
 <hr>
 
-<div class="experience-entry">
-  <div class="experience-entry__header">
-    <div class="experience-entry__organization">Deutsche Bank Securities Inc.</div>
-    <div class="experience-entry__location">Columbus Circle, NY</div>
-    <div class="experience-entry__role">Quantitative Rates Trader Associate</div>
-    <div class="experience-entry__dates">November 2025 – Present</div>
-  </div>
+<div class="experience-entry experience-entry--with-logo">
+  <img class="experience-entry__logo" src="{{ site.baseurl }}/images/Deutsche%20Bank%20Logo.jpg" alt="Deutsche Bank logo">
+  <div class="experience-entry__content">
+    <div class="experience-entry__header">
+      <div class="experience-entry__organization">Deutsche Bank Securities Inc.</div>
+      <div class="experience-entry__location">Columbus Circle, NY</div>
+      <div class="experience-entry__role">Quantitative Rates Trader Associate</div>
+      <div class="experience-entry__dates">November 2025 – Present</div>
+    </div>
 
-  <p>Systematic rates trader managing market making across U.S. Treasuries and listed rates futures, with focus on pricing, hedging/real-time risk management, execution optimization. Alpha research in microstructure and systematic relative value.</p>
+    <p>Systematic rates trader managing market making across U.S. Treasuries and listed rates futures, with focus on pricing, hedging/real-time risk management, execution optimization. Alpha research in microstructure and systematic relative value.</p>
+  </div>
 </div>
 
 # Previous Work Experience
 
 <hr>
 
-<div class="experience-entry">
-  <div class="experience-entry__header">
-    <div class="experience-entry__organization">Deutsche Bank AG</div>
-    <div class="experience-entry__location">Columbus Circle, NY</div>
-    <div class="experience-entry__role"><a href="/work-experience/deutsche-bank-machine-learning-engineer/">Machine Learning Engineer Associate</a></div>
-    <div class="experience-entry__dates">July 2022 – November 2025</div>
-  </div>
+<div class="experience-entry experience-entry--with-logo">
+  <img class="experience-entry__logo" src="{{ site.baseurl }}/images/Deutsche%20Bank%20Logo.jpg" alt="Deutsche Bank logo">
+  <div class="experience-entry__content">
+    <div class="experience-entry__header">
+      <div class="experience-entry__organization">Deutsche Bank AG</div>
+      <div class="experience-entry__location">Columbus Circle, NY</div>
+      <div class="experience-entry__role"><a href="/work-experience/deutsche-bank-machine-learning-engineer/">Machine Learning Engineer Associate</a></div>
+      <div class="experience-entry__dates">July 2022 – November 2025</div>
+    </div>
 
-  <p>Built Python and PySpark machine learning pipelines for trade surveillance across FX, equities, and other asset classes, and developed NLP-based client analytics for internal email data.</p>
+    <p>Built Python and PySpark machine learning pipelines for trade surveillance across FX, equities, and other asset classes, and developed NLP-based client analytics for internal email data.</p>
+  </div>
 </div>
 
 <div class="experience-entry">

@@ -24,7 +24,7 @@ Quantitative finance and machine learning professional with experience in fixed-
   </div>
 </div>
 
-### [Machine Learning Engineer Associate](/work-experience/deutsche-bank-machine-learning-engineer/)
+### Machine Learning Engineer Associate
 <div class="cv-experience-entry">
   <div class="cv-experience-entry__body">
     <p><strong>Deutsche Bank AG</strong> · Columbus Circle, NY · July 2022 – November 2025</p>
@@ -39,7 +39,7 @@ Quantitative finance and machine learning professional with experience in fixed-
 
 ## Research Experience
 
-### [Research Assistant — Aresty Research Center](/work-experience/aresty-research-assistant/)
+### Research Assistant — Aresty Research Center
 **Rutgers University** · Piscataway, NJ · September 2021 – May 2022
 
 - Collected and analyzed more than 200 million 3-D printing data points across 300+ HDF5 files.
@@ -57,7 +57,7 @@ September 2018 – May 2022 · Magna Cum Laude
 
 ## Entrepreneurship
 
-### [Founder and Securities Analyst — Bullwark Holdings LLC](/work-experience/bullwark-founder-securities-analyst/)
+### Founder and Securities Analyst — Bullwark Holdings LLC
 New Brunswick, NJ · October 2019 – March 2022
 
 - Grew separately managed accounts to $600,000 and delivered a 42% gross return since inception, compared with SPY's 37.7% return; average portfolio beta was 0.90.

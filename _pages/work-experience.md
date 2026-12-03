@@ -69,15 +69,18 @@ blue_headings: true
 
 <hr>
 
-<div class="experience-entry">
-  <div class="experience-entry__header">
-    <div class="experience-entry__organization">Deutsche Bank AG</div>
-    <div class="experience-entry__location">Wall Street, New York</div>
-    <div class="experience-entry__role"><a href="/work-experience/deutsche-bank-technology-summer-analyst/">Technology Summer Analyst</a></div>
-    <div class="experience-entry__dates">June 2021 – August 2021</div>
-  </div>
+<div class="experience-entry experience-entry--with-logo">
+  <img class="experience-entry__logo" src="{{ site.baseurl }}/images/Deutsche%20Bank%20Logo.png" alt="Deutsche Bank logo">
+  <div class="experience-entry__content">
+    <div class="experience-entry__header">
+      <div class="experience-entry__organization">Deutsche Bank AG</div>
+      <div class="experience-entry__location">Wall Street, New York</div>
+      <div class="experience-entry__role"><a href="/work-experience/deutsche-bank-technology-summer-analyst/">Technology Summer Analyst</a></div>
+      <div class="experience-entry__dates">June 2021 – August 2021</div>
+    </div>
 
-  <p>Built a central Python Flask application connecting microservices and MySQL databases to process internal employee and client data, including unstructured data, and improve operational efficiency.</p>
+    <p>Built a central Python Flask application connecting microservices and MySQL databases to process internal employee and client data, including unstructured data, and improve operational efficiency.</p>
+  </div>
 </div>
 
 <div class="experience-entry">

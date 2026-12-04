@@ -2,9 +2,8 @@
 """Generate the default 1200x630 OG image for Academic Pages (academicpages.github.io).
 
 Pillow-only, byte-reproducible. Clean academic card matching the template:
-white ground, #36c link-blue accent (the site's favicon/icon color), the site's
-actual favicon logo (images/favicon-512x512.png, the OOjs "academic-progressive"
-icon used across the template), title + subtitle + content pills + domain chip.
+white ground, #36c link-blue accent, the site's current favicon
+(images/favicon-512x512.png), title + subtitle + content pills + domain chip.
 
 Usage:
     python3 scripts/make-og-image.py
@@ -48,7 +47,7 @@ def main():
     f_pill = font(28, bold=True)
     f_domain = font(30, bold=True)
 
-    # Official site logo (top-right): composite the template's real favicon
+    # Site logo (top-right), sourced from the current favicon asset.
     logo_path = os.path.join(REPO_ROOT, "images", "favicon-512x512.png")
     if os.path.exists(logo_path):
         logo = Image.open(logo_path).convert("RGBA")

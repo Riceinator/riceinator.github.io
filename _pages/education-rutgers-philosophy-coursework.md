@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Rutgers B.A. in Philosophy Coursework"
+title: "Coursework"
 permalink: /education/rutgers-philosophy-coursework/
 author_profile: true
 ---

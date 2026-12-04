@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Rutgers B.S. in Mechanical Engineering Coursework"
+title: "Coursework"
 permalink: /education/rutgers-mechanical-engineering-coursework/
 author_profile: true
 ---

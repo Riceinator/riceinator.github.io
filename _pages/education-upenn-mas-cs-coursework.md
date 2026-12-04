@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "M.A.S. in Computer Science Coursework"
+title: "Coursework"
 permalink: /education/upenn-mas-cs-coursework/
 author_profile: true
 ---

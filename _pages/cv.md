@@ -16,53 +16,111 @@ Quantitative finance and machine learning professional with experience in fixed-
 
 ## Work Experience
 
-### Quantitative Rates Trader Associate
-<div class="cv-experience-entry">
-  <div class="cv-experience-entry__body">
-    <p><strong>Deutsche Bank Securities Inc.</strong> · Columbus Circle, NY · November 2025 – Present</p>
-    <p>Manage market-making and day-to-day risk for U.S. Treasury products, including pricing, hedging, and inventory management.</p>
+<div class="cv-entry">
+  <div class="cv-entry__header">
+    <div>
+      <div class="cv-entry__organization">Deutsche Bank Securities Inc.</div>
+      <div class="cv-entry__role">Quantitative Rates Trader Associate</div>
+    </div>
+    <div class="cv-entry__meta">
+      <div>Columbus Circle, NY</div>
+      <div>November 2025 – Present</div>
+    </div>
   </div>
+  <ul>
+    <li>Manage market-making and day-to-day risk for U.S. Treasury products, including pricing, hedging, and inventory management.</li>
+  </ul>
 </div>
 
-### Machine Learning Engineer Associate
-<div class="cv-experience-entry">
-  <div class="cv-experience-entry__body">
-    <p><strong>Deutsche Bank AG</strong> · Columbus Circle, NY · July 2022 – November 2025</p>
-    <ul>
-      <li>Built Python and PySpark trade-surveillance pipelines using Logistic Regression and XGBoost across six asset classes; achieved 90–95% accuracy and 80–85% F1, with risk-based alert triage.</li>
-      <li>Helped reduce false-positive alerts by up to 10% per asset class and compliance analyst and software costs by approximately $150,000.</li>
-      <li>Coordinated the production deployment of 40+ models and mentored five junior engineers.</li>
-      <li>Processed 100,000+ internal trader emails with PySpark and Hadoop; applied BERTopic and LDA and built Streamlit dashboards. Used LoRA fine-tuning to reduce training time by over 90%.</li>
-    </ul>
+<div class="cv-entry">
+  <div class="cv-entry__header">
+    <div>
+      <div class="cv-entry__organization">Deutsche Bank AG</div>
+      <div class="cv-entry__role">Machine Learning Engineer Associate</div>
+    </div>
+    <div class="cv-entry__meta">
+      <div>Columbus Circle, NY</div>
+      <div>July 2022 – November 2025</div>
+    </div>
   </div>
+  <ul>
+    <li>Built Python and PySpark trade-surveillance pipelines using Logistic Regression and XGBoost across six asset classes; achieved 90–95% accuracy and 80–85% F1, with risk-based alert triage.</li>
+    <li>Helped reduce false-positive alerts by up to 10% per asset class and compliance analyst and software costs by approximately $150,000.</li>
+    <li>Coordinated the production deployment of 40+ models and mentored five junior engineers.</li>
+    <li>Processed 100,000+ internal trader emails with PySpark and Hadoop; applied BERTopic and LDA and built Streamlit dashboards. Used LoRA fine-tuning to reduce training time by over 90%.</li>
+  </ul>
 </div>
 
 ## Research Experience
 
-### Research Assistant — Aresty Research Center
-**Rutgers University** · Piscataway, NJ · September 2021 – May 2022
-
-- Collected and analyzed more than 200 million 3-D printing data points across 300+ HDF5 files.
-- Developed K-Nearest Neighbors, Support Vector Machine, and neural-network classifiers; the binary neural-network model achieved 92% accuracy and an AUC-ROC of 0.84.
+<div class="cv-entry">
+  <div class="cv-entry__header">
+    <div>
+      <div class="cv-entry__organization">Aresty Research Center, Rutgers University</div>
+      <div class="cv-entry__role">Research Assistant</div>
+    </div>
+    <div class="cv-entry__meta">
+      <div>Piscataway, NJ</div>
+      <div>September 2021 – May 2022</div>
+    </div>
+  </div>
+  <ul>
+    <li>Collected and analyzed more than 200 million 3-D printing data points across 300+ HDF5 files.</li>
+    <li>Developed K-Nearest Neighbors, Support Vector Machine, and neural-network classifiers; the binary neural-network model achieved 92% accuracy and an AUC-ROC of 0.84.</li>
+  </ul>
+</div>
 
 ## Education
 
-### University of Pennsylvania
-**Master of Applied Science in Computer Science**, Artificial Intelligence Concentration; **M.S.E. in Data Science**, Dual Degree<br>
-Expected August 2028
+<div class="cv-entry">
+  <div class="cv-entry__header">
+    <div class="cv-entry__organization">University of Pennsylvania</div>
+    <div class="cv-entry__meta">Philadelphia, PA</div>
+  </div>
+  <div class="cv-entry__degree-row">
+    <div><strong>Master of Applied Science in Computer Science</strong>, Artificial Intelligence Concentration</div>
+    <div class="cv-entry__meta">December 2026</div>
+  </div>
+  <div class="cv-entry__degree-row">
+    <div><strong>M.S.E. in Data Science</strong>, Dual Degree</div>
+    <div class="cv-entry__meta">Expected Graduation: August 2028</div>
+  </div>
+</div>
 
-### Rutgers University – New Brunswick
-**B.S. in Mechanical Engineering**, Energy Concentration; **B.A. in Philosophy**, Dual Degree<br>
-September 2018 – May 2022 · Magna Cum Laude
+<div class="cv-entry">
+  <div class="cv-entry__header">
+    <div class="cv-entry__organization">Rutgers University – New Brunswick</div>
+    <div class="cv-entry__meta">New Brunswick, NJ</div>
+  </div>
+  <div class="cv-entry__degree-row">
+    <div><strong>B.S. in Mechanical Engineering</strong>, Energy Concentration · Magna Cum Laude</div>
+    <div class="cv-entry__meta">September 2018 – May 2022</div>
+  </div>
+  <div class="cv-entry__degree-row">
+    <div><strong>B.A. in Philosophy</strong>, Dual Degree</div>
+    <div></div>
+  </div>
+</div>
 
 ## Entrepreneurship
 
-### Founder and Securities Analyst — Bullwark Holdings LLC
-New Brunswick, NJ · October 2019 – March 2022
-
-- Grew separately managed accounts to $600,000 and delivered a 42% gross return since inception, compared with SPY's 37.7% return; average portfolio beta was 0.90.
-- Built Python and Jupyter-based analytics for equity betas, CAPM, multivariate regression, Monte Carlo risk simulations, and ARIMA earnings forecasts.
-- Developed a Markowitz mean-variance optimization workflow with pandas, NumPy, and PyPortfolioOpt.
+<div class="cv-entry">
+  <div class="cv-entry__header">
+    <div>
+      <div class="cv-entry__organization">Bullwark Holdings LLC</div>
+      <div class="cv-entry__role">Founder and Securities Analyst</div>
+    </div>
+    <div class="cv-entry__meta">
+      <div>New Brunswick, NJ</div>
+      <div>October 2019 – March 2022</div>
+    </div>
+  </div>
+  <ul>
+    <li>Grew separately managed accounts to $600,000 and delivered a 42% gross return since inception, compared with SPY's 37.7% return; average portfolio beta was 0.90.</li>
+    <li>Built Python and Jupyter-based analytics for equity betas, CAPM, multivariate regression, Monte Carlo risk simulations, and ARIMA earnings forecasts.</li>
+    <li>Developed a Markowitz mean-variance optimization workflow with pandas, NumPy, and PyPortfolioOpt.</li>
+  </ul>
+</div>
 
 ## Skills & Licenses
 

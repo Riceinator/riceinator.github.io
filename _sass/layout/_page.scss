@@ -272,6 +272,24 @@
     }
 
   }
+
+  &--work-experience {
+    > hr {
+      margin: 0.6em 0;
+    }
+
+    .experience-entry__header {
+      margin: 0.85em 0 0.25em;
+    }
+
+    .experience-entry__logo {
+      margin-top: 0.85em;
+    }
+
+    .experience-entry p {
+      margin-bottom: 0.75em;
+    }
+  }
 }
 
 .page__content {

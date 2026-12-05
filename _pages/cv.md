@@ -65,7 +65,8 @@ Quantitative finance and machine learning professional with experience in fixed-
     </div>
   </div>
   <ul>
-    <li>Collected and analyzed more than 200 million 3-D printing data points across 300+ HDF5 files.</li>
+    <li>Collected and wrangled more than 200 million 3-D printing data points and parameters from 300+ HDF5 files containing layer data for 3-D printed parts.</li>
+    <li>Conducted research under Professor Weihong Guo in the Department of Industrial and Systems Engineering.</li>
     <li>Developed K-Nearest Neighbors, Support Vector Machine, and neural-network classifiers; the binary neural-network model achieved 92% accuracy and an AUC-ROC of 0.84.</li>
   </ul>
 </div>
@@ -78,12 +79,12 @@ Quantitative finance and machine learning professional with experience in fixed-
     <div class="cv-entry__meta">Philadelphia, PA</div>
   </div>
   <div class="cv-entry__degree-row">
-    <div><strong>Master of Applied Science in Computer Science</strong>, Artificial Intelligence Concentration</div>
-    <div class="cv-entry__meta">December 2026</div>
+    <div>M.S.E. in Data Science, Dual Degree</div>
+    <div class="cv-entry__meta">Expected Graduation: August 2028</div>
   </div>
   <div class="cv-entry__degree-row">
-    <div><strong>M.S.E. in Data Science</strong>, Dual Degree</div>
-    <div class="cv-entry__meta">Expected Graduation: August 2028</div>
+    <div>Master of Applied Science in Computer Science, Artificial Intelligence Concentration</div>
+    <div class="cv-entry__meta">December 2026</div>
   </div>
 </div>
 

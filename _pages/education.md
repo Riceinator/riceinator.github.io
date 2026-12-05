@@ -8,7 +8,7 @@ blue_headings: true
 
 <section class="education-entry">
   <div class="education-entry__header">
-    <h1 class="education-entry__institution">University of Pennsylvania</h1>
+    <h1 class="education-entry__institution">University of Pennsylvania – School of Engineering and Applied Science</h1>
     <div class="education-entry__location">Philadelphia, PA</div>
     <hr class="education-entry__divider">
     <div class="education-entry__details-with-logo">

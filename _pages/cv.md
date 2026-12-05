@@ -28,26 +28,23 @@ Quantitative finance and machine learning professional with experience in fixed-
     </div>
   </div>
   <ul>
-    <li>Manage market-making and day-to-day risk for U.S. Treasury products, including pricing, hedging, and inventory management.</li>
+    <li>Systematic rates trader managing market making across U.S. Treasuries and listed rates futures, with focus on pricing, hedging/real-time risk management, execution optimization. Alpha research in microstructure and systematic relative value.</li>
   </ul>
 </div>
 
 <div class="cv-entry">
   <div class="cv-entry__header">
     <div>
-      <div class="cv-entry__organization">Deutsche Bank AG</div>
-      <div class="cv-entry__role">Machine Learning Engineer Associate</div>
+      <div><span class="cv-entry__organization">Deutsche Bank AG</span>, <span class="cv-entry__role">Machine Learning Engineer Associate</span></div>
+      <div><em>Project: Trade Surveillance System</em></div>
     </div>
-    <div class="cv-entry__meta">
-      <div>Columbus Circle, NY</div>
-      <div>July 2022 – November 2025</div>
-    </div>
+    <div class="cv-entry__meta">Columbus Circle, NY | July 2022 – November 2025</div>
   </div>
   <ul>
-    <li>Built Python and PySpark trade-surveillance pipelines using Logistic Regression and XGBoost across six asset classes; achieved 90–95% accuracy and 80–85% F1, with risk-based alert triage.</li>
-    <li>Helped reduce false-positive alerts by up to 10% per asset class and compliance analyst and software costs by approximately $150,000.</li>
-    <li>Coordinated the production deployment of 40+ models and mentored five junior engineers.</li>
-    <li>Processed 100,000+ internal trader emails with PySpark and Hadoop; applied BERTopic and LDA and built Streamlit dashboards. Used LoRA fine-tuning to reduce training time by over 90%.</li>
+    <li>Built a machine-learning trade-surveillance system that augmented threshold-based alerts by analyzing trade size and volume, saving approximately $150,000 in compliance analyst and software costs.</li>
+    <li>Built Python and PySpark machine-learning pipelines using Logistic Regression and XGBoost to detect potentially fraudulent trades across six asset classes, including FX and equities, achieving 90–95% accuracy and 80–85% F1.</li>
+    <li>Ranked potentially fraudulent trades as low, medium, or high risk using model probability scores, reducing false-positive alerts by up to 10% per asset class.</li>
+    <li>Coordinated with product owners and management to deploy 40+ models; mentored five junior engineers rotating on the team, contributing to an early promotion to associate.</li>
   </ul>
 </div>
 
@@ -65,8 +62,8 @@ Quantitative finance and machine learning professional with experience in fixed-
     </div>
   </div>
   <ul>
-    <li>Collected and wrangled more than 200 million 3-D printing data points and parameters from 300+ HDF5 files containing layer data for 3-D printed parts.</li>
     <li>Conducted research under Professor Weihong Guo in the Department of Industrial and Systems Engineering.</li>
+    <li>Collected and wrangled more than 200 million 3-D printing data points and parameters from 300+ HDF5 files containing layer data for 3-D printed parts.</li>
     <li>Developed K-Nearest Neighbors, Support Vector Machine, and neural-network classifiers; the binary neural-network model achieved 92% accuracy and an AUC-ROC of 0.84.</li>
   </ul>
 </div>
@@ -94,11 +91,11 @@ Quantitative finance and machine learning professional with experience in fixed-
     <div class="cv-entry__meta">New Brunswick, NJ</div>
   </div>
   <div class="cv-entry__degree-row">
-    <div><strong>B.S. in Mechanical Engineering</strong>, Energy Concentration · Magna Cum Laude</div>
+    <div>B.S. in Mechanical Engineering, Energy Concentration · Magna Cum Laude</div>
     <div class="cv-entry__meta">September 2018 – May 2022</div>
   </div>
   <div class="cv-entry__degree-row">
-    <div><strong>B.A. in Philosophy</strong>, Dual Degree</div>
+    <div>B.A. in Philosophy, Dual Degree</div>
     <div></div>
   </div>
 </div>

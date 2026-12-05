@@ -333,6 +333,25 @@
   }
 }
 
+.page__content--work-experience {
+  > p:first-child {
+    margin-bottom: 0.8em;
+  }
+
+  h2 {
+    margin: 1.4em 0 0.35em;
+    padding-bottom: 0.3em;
+  }
+
+  ul {
+    margin-bottom: 0.75em;
+  }
+
+  li {
+    margin-bottom: 0.25em;
+  }
+}
+
 .page__content,
 .archive {
   :is(h1, h2, h3, h4, h5, h6)[id] {

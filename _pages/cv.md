@@ -120,7 +120,10 @@ Quantitative finance and machine learning professional with experience in fixed-
 
 ## Skills & Licenses
 
-- **Programming and tools:** Python (pandas, NumPy, scikit-learn, PyTorch, matplotlib), Jupyter Notebook, Kdb+/Q, SQL, MATLAB, Linux.
-- **Technical areas:** Deep learning, machine learning, quantitative research, systematic trading, fixed income, Bloomberg.
-- **Languages:** English and Mandarin (native); Taiwanese Hokkien (conversational).
-- **FINRA licenses:** SIE, Series 7, Series 63.
+**Software Languages:** Python (Advanced Level, Libraries: pandas, NumPy, scikit-learn, PyTorch, matplotlib), Jupyter Notebook, Kdb+/Q (Intermediate Level), SQL (Intermediate Level), MATLAB (Intermediate Level), Linux.
+
+**Languages:** Native in English and Mandarin, Conversant in Taiwanese Hokkien.
+
+**Technical Skills:** Deep Learning & Machine Learning, Quantitative Research, Systematic Trading, Fixed Income, Bloomberg.
+
+**FINRA Licenses:** SIE, Series 7, Series 63.

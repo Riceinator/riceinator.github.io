@@ -76,7 +76,7 @@ Quantitative finance and machine learning professional with experience in fixed-
     <div class="cv-entry__meta">Expected Graduation: August 2028</div>
   </div>
   <div class="cv-entry__degree-row">
-    <div>Master of Applied Science in Computer Science (Artificial Intelligence Concentration), M.S.E. in Data Science (Dual Degree)</div>
+    <div>Master of Applied Science in Computer Science · Artificial Intelligence Concentration · M.S.E. in Data Science · Dual Degree</div>
     <div></div>
   </div>
 </div>
@@ -87,7 +87,7 @@ Quantitative finance and machine learning professional with experience in fixed-
     <div class="cv-entry__meta">September 2018 – May 2022</div>
   </div>
   <div class="cv-entry__degree-row">
-    <div>B.S. in Mechanical Engineering (Energy Concentration, Magna Cum Laude), B.A. in Philosophy (Dual Degree)</div>
+    <div>B.S. in Mechanical Engineering · Energy Concentration · Magna Cum Laude · B.A. in Philosophy · Dual Degree</div>
     <div></div>
   </div>
 </div>

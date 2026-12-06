@@ -35,10 +35,14 @@ Quantitative finance and machine learning professional with experience in fixed-
 <div class="cv-entry">
   <div class="cv-entry__header">
     <div>
-      <div><span class="cv-entry__organization">Deutsche Bank AG</span>, <span class="cv-entry__role">Machine Learning Engineer Associate</span></div>
+      <div class="cv-entry__organization">Deutsche Bank AG</div>
+      <div class="cv-entry__role">Machine Learning Engineer Associate</div>
       <div><em>Project: Trade Surveillance System</em></div>
     </div>
-    <div class="cv-entry__meta">Columbus Circle, NY | July 2022 – November 2025</div>
+    <div class="cv-entry__meta">
+      <div>Columbus Circle, NY</div>
+      <div>July 2022 – November 2025</div>
+    </div>
   </div>
   <ul>
     <li>Built a machine-learning trade-surveillance system that augmented threshold-based alerts by analyzing trade size and volume, saving approximately $150,000 in compliance analyst and software costs.</li>

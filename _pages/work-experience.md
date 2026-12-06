@@ -63,7 +63,7 @@ blue_headings: true
     <div class="experience-entry__header">
       <div class="experience-entry__organization">Bullwark Holdings LLC</div>
       <div class="experience-entry__location">New Brunswick, NJ</div>
-      <div class="experience-entry__role"><a href="/work-experience/bullwark-founder-securities-analyst/">Founder and Securities Analyst</a></div>
+      <div class="experience-entry__role">Founder and Securities Analyst</div>
       <div class="experience-entry__dates">October 2019 – March 2022</div>
     </div>
 

@@ -106,9 +106,7 @@ Quantitative finance and machine learning professional with experience in fixed-
     </div>
   </div>
   <ul>
-    <li>Grew separately managed accounts to $600,000 and delivered a 42% gross return since inception, compared with SPY's 37.7% return; average portfolio beta was 0.90.</li>
-    <li>Built Python and Jupyter-based analytics for equity betas, CAPM, multivariate regression, Monte Carlo risk simulations, and ARIMA earnings forecasts.</li>
-    <li>Developed a Markowitz mean-variance optimization workflow with pandas, NumPy, and PyPortfolioOpt.</li>
+    <li>Managed separately managed account and developed a Python analytics pipeline for portfolio risk, regression analysis, Monte Carlo simulation, earnings forecasting, and mean-variance optimization.</li>
   </ul>
 </div>
 

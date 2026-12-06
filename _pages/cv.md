@@ -73,21 +73,29 @@ Quantitative finance and machine learning professional with experience in fixed-
 <div class="cv-entry">
   <div class="cv-entry__header">
     <div class="cv-entry__organization">University of Pennsylvania – School of Engineering and Applied Science</div>
+    <div class="cv-entry__meta">Philadelphia, PA</div>
+  </div>
+  <div class="cv-entry__degree-row">
+    <div>Master of Science in Engineering in Data Science · Dual Degree</div>
     <div class="cv-entry__meta">Expected Graduation: August 2028</div>
   </div>
   <div class="cv-entry__degree-row">
-    <div>Master of Applied Science in Computer Science · Artificial Intelligence Concentration · M.S.E. in Data Science · Dual Degree</div>
-    <div></div>
+    <div>Master of Applied Science in Computer Science · Artificial Intelligence Concentration</div>
+    <div class="cv-entry__meta">December 2026</div>
   </div>
 </div>
 
 <div class="cv-entry">
   <div class="cv-entry__header">
     <div class="cv-entry__organization">Rutgers University – New Brunswick</div>
+    <div class="cv-entry__meta">New Brunswick, NJ</div>
+  </div>
+  <div class="cv-entry__degree-row">
+    <div>Bachelor of Science in Mechanical Engineering · Energy Concentration · Magna Cum Laude</div>
     <div class="cv-entry__meta">September 2018 – May 2022</div>
   </div>
   <div class="cv-entry__degree-row">
-    <div>B.S. in Mechanical Engineering · Energy Concentration · Magna Cum Laude · B.A. in Philosophy · Dual Degree</div>
+    <div>Bachelor of Arts in Philosophy · Dual Degree</div>
     <div></div>
   </div>
 </div>

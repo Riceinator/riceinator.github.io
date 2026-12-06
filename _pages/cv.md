@@ -46,6 +46,12 @@ Quantitative finance and machine learning professional with experience in fixed-
     <li>Ranked potentially fraudulent trades as low, medium, or high risk using model probability scores, reducing false-positive alerts by up to 10% per asset class.</li>
     <li>Coordinated with product owners and management to deploy 40+ models; mentored five junior engineers rotating on the team, contributing to an early promotion to associate.</li>
   </ul>
+  <div><em>Project: Client Analytics Platform</em></div>
+  <ul>
+    <li>Used PySpark to create Hadoop jobs that processed, filtered, and transformed 100,000+ internal emails between traders.</li>
+    <li>Performed topic modeling on email text using BERTopic and Latent Dirichlet Allocation (LDA), extracting topics and subtopics and creating interactive Streamlit dashboards to visualize the results.</li>
+    <li>Fine-tuned a logistic regression model using Low-Rank Adaptation (LoRA), reducing training time by over 90%.</li>
+  </ul>
 </div>
 
 ## Research Experience
